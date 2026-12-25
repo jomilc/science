@@ -11,7 +11,7 @@
     "score": 100,
     "status": "new",
     "first_seen": "2026-11-11T18:24:38.233462+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 25,
@@ -173,27 +173,13 @@
     "title": "Vagas de Remoto Geoprocessamento | Indeed",
     "organization": "Br",
     "url": "https://br.indeed.com/q-remoto-geoprocessamento-vagas.html",
-    "snippet": "Oportunidades de emprego de Analista, Desenvolvedor Back-end, Auxiliar De Geoprocessamento. Confira 39 vagas abertas no momento.",
+    "snippet": "Profissional de nível pleno, com domínio de ferramentas SIG (Sistemas de Informação Geográfica) e experiência comprovada em sensoriamento remoto e atividades…",
     "source": "br.indeed.com",
     "category": "environmental",
     "score": 90,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 1744,
-    "fingerprint": "da46e18f2a46e28e8a59b48dc71a02263d29e546fd45663fb7c27f1287b42c17",
-    "title": "Vagas: sensoriamento remoto - Estado de São Paulo - Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-sensoriamento-remoto-l-estado-de-são-paulo-vagas.html",
-    "snippet": "Encontre 12 vagas de Sensoriamento Remoto em Estado de São Paulo. Confira novas oportunidades e candidate-se hoje.",
-    "source": "br.indeed.com",
-    "category": "universities",
-    "score": 90,
-    "status": "new",
-    "first_seen": "2026-08-17T11:25:52.728858+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 2755,
@@ -207,7 +193,7 @@
     "score": 90,
     "status": "new",
     "first_seen": "2026-09-04T14:49:57.137375+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 4120,
@@ -221,6 +207,34 @@
     "score": 90,
     "status": "new",
     "first_seen": "2026-10-05T19:31:01.608667+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4870,
+    "fingerprint": "9ceb71cafcdfda760ff59036f9b1c28002831aa97769462fb6304a0352b4c3b8",
+    "title": "Vagas Crossgeo — vagas de GIS, geoprocessamento ...",
+    "organization": "Vagas",
+    "url": "https://vagas.crossgeo.com.br/",
+    "snippet": "GIS, geoprocessamento, sensoriamento remoto, drones e GeoIA — no Brasil e no exterior, num só lugar. Cole seu currículo e o agente mostra as vagas em que você tem mais chance.",
+    "source": "vagas.crossgeo.com.br",
+    "category": "environmental",
+    "score": 90,
+    "status": "new",
+    "first_seen": "2026-11-09T21:18:30.027628+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 1744,
+    "fingerprint": "da46e18f2a46e28e8a59b48dc71a02263d29e546fd45663fb7c27f1287b42c17",
+    "title": "Vagas: sensoriamento remoto - Estado de São Paulo - Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-sensoriamento-remoto-l-estado-de-são-paulo-vagas.html",
+    "snippet": "Encontre 12 vagas de Sensoriamento Remoto em Estado de São Paulo. Confira novas oportunidades e candidate-se hoje.",
+    "source": "br.indeed.com",
+    "category": "universities",
+    "score": 90,
+    "status": "new",
+    "first_seen": "2026-08-17T11:25:52.728858+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
@@ -250,20 +264,6 @@
     "status": "new",
     "first_seen": "2026-12-23T17:45:04.281930+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 4870,
-    "fingerprint": "9ceb71cafcdfda760ff59036f9b1c28002831aa97769462fb6304a0352b4c3b8",
-    "title": "Vagas Crossgeo — vagas de GIS, geoprocessamento ...",
-    "organization": "Vagas",
-    "url": "https://vagas.crossgeo.com.br/",
-    "snippet": "GIS, geoprocessamento, sensoriamento remoto, drones e GeoIA — no Brasil e no exterior, num só lugar. Cole seu currículo e o agente mostra as vagas em que você tem mais chance.",
-    "source": "vagas.crossgeo.com.br",
-    "category": "environmental",
-    "score": 90,
-    "status": "new",
-    "first_seen": "2026-11-09T21:18:30.027628+00:00",
-    "last_seen": "2026-12-18T16:37:33.312321+00:00"
   },
   {
     "id": 6293,
@@ -795,7 +795,7 @@
     "score": 88,
     "status": "new",
     "first_seen": "2026-08-10T11:47:18.383002+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 1306,
@@ -1038,16 +1038,16 @@
   {
     "id": 14,
     "fingerprint": "06cac187bc862dc9eff9f04c6fd84f3673d1ce3595491754a4088ca86417e5a0",
-    "title": "Vagas de Geoprocessamento em Brasil (644 vagas) | LinkedIn",
+    "title": "Vagas de Geoprocessamento em Brasil (658 vagas) | LinkedIn",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/geoprocessamento-vagas",
-    "snippet": "As 644 melhores vagas de Geoprocessamento hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Geoprocessamento todos os dias.",
+    "snippet": "As 658 melhores vagas de Geoprocessamento hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Geoprocessamento todos os dias.",
     "source": "br.linkedin.com",
     "category": "environmental",
     "score": 78,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 103,
@@ -1055,13 +1055,13 @@
     "title": "Vagas de Geoprocessamento em São Paulo, São Paulo, Brasil ...",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/geoprocessamento-vagas-são-paulo",
-    "snippet": "As 143 melhores vagas de Geoprocessamento hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Geoprocessamento todos...",
+    "snippet": "As 150 melhores vagas de Geoprocessamento hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Geoprocessamento todos...",
     "source": "br.linkedin.com",
     "category": "universities",
     "score": 78,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 2602,
@@ -1075,7 +1075,7 @@
     "score": 78,
     "status": "new",
     "first_seen": "2026-09-02T14:59:26.105137+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 2629,
@@ -1089,7 +1089,7 @@
     "score": 78,
     "status": "new",
     "first_seen": "2026-09-02T14:59:26.105137+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 3743,
@@ -1103,7 +1103,35 @@
     "score": 78,
     "status": "new",
     "first_seen": "2026-09-25T15:44:36.446062+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4122,
+    "fingerprint": "38c99c3c653bdd7f7ddbc989672345774a6bc7b0cb0c7bcf8c271d6cdf83b99c",
+    "title": "VENHA SER MRV&CO",
+    "organization": "Vagas Mrveco",
+    "url": "https://vagas-mrveco.gupy.io/",
+    "snippet": "Você, colaborador (a) MRV&CO, ganha 1 dia de folga para aproveitar sua data especial da forma que preferir! Inclusive se seu aniversário cair no final de semana, feriado ou no período de férias.",
+    "source": "vagas-mrveco.gupy.io",
+    "category": "environmental",
+    "score": 78,
+    "status": "new",
+    "first_seen": "2026-10-05T19:31:01.608667+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4882,
+    "fingerprint": "6dffaac3b5e6ced86405f5a78531b3d5a709d5896d822c31ae16e92081e4e1d7",
+    "title": "Vagas de Engenharia Florestal Home Office | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-engenharia-florestal-home-office-vagas.html",
+    "snippet": "Encontre 169 vagas de Engenharia Florestal Home Office. Confira novas oportunidades e candidate-se hoje.",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 78,
+    "status": "new",
+    "first_seen": "2026-11-09T21:18:30.027628+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5751,
@@ -1117,7 +1145,7 @@
     "score": 78,
     "status": "new",
     "first_seen": "2026-12-03T13:07:45.735513+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 6401,
@@ -2097,34 +2125,6 @@
     "score": 78,
     "status": "new",
     "first_seen": "2026-10-05T19:31:01.608667+00:00",
-    "last_seen": "2026-12-03T13:07:45.735513+00:00"
-  },
-  {
-    "id": 4122,
-    "fingerprint": "38c99c3c653bdd7f7ddbc989672345774a6bc7b0cb0c7bcf8c271d6cdf83b99c",
-    "title": "VENHA SER MRV&CO",
-    "organization": "Vagas Mrveco",
-    "url": "https://vagas-mrveco.gupy.io/",
-    "snippet": "Você, colaborador (a) MRV&CO, ganha 1 dia de folga para aproveitar sua data especial da forma que preferir! Inclusive se seu aniversário cair no final de semana, feriado ou no período de férias.",
-    "source": "vagas-mrveco.gupy.io",
-    "category": "environmental",
-    "score": 78,
-    "status": "new",
-    "first_seen": "2026-10-05T19:31:01.608667+00:00",
-    "last_seen": "2026-12-03T13:07:45.735513+00:00"
-  },
-  {
-    "id": 4882,
-    "fingerprint": "6dffaac3b5e6ced86405f5a78531b3d5a709d5896d822c31ae16e92081e4e1d7",
-    "title": "Vagas de Engenharia Florestal Home Office | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-engenharia-florestal-home-office-vagas.html",
-    "snippet": "Encontre 162 vagas de Engenharia Florestal Home Office. Confira novas oportunidades e candidate-se hoje.",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 78,
-    "status": "new",
-    "first_seen": "2026-11-09T21:18:30.027628+00:00",
     "last_seen": "2026-12-03T13:07:45.735513+00:00"
   },
   {
@@ -4060,6 +4060,20 @@
     "last_seen": "2026-07-27T13:39:36.802639+00:00"
   },
   {
+    "id": 1850,
+    "fingerprint": "578ff42dc80c741d238e15ef15a76ed56f37cf2c2a5f176a81307c54f41cdac0",
+    "title": "GR - Concursos Públicos - University of São Paulo",
+    "organization": "Uspdigital",
+    "url": "https://uspdigital.usp.br/gr/admissao",
+    "snippet": "Clique aqui para acessar o roteiro de inscrição. Inscrito?",
+    "source": "uspdigital.usp.br",
+    "category": "universities",
+    "score": 69,
+    "status": "new",
+    "first_seen": "2026-08-17T11:25:52.728858+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
     "id": 1851,
     "fingerprint": "8fd8bc4200cfa94c3b553c9629e341c55230e124c404af159c410b55e8d8f2ef",
     "title": "Ingresso por Processo Seletivo – Docentes – DRH USP",
@@ -4071,7 +4085,7 @@
     "score": 69,
     "status": "new",
     "first_seen": "2026-08-17T11:25:52.728858+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 1852,
@@ -4085,21 +4099,7 @@
     "score": 69,
     "status": "new",
     "first_seen": "2026-08-17T11:25:52.728858+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 1850,
-    "fingerprint": "578ff42dc80c741d238e15ef15a76ed56f37cf2c2a5f176a81307c54f41cdac0",
-    "title": "GR - Concursos Públicos - University of São Paulo",
-    "organization": "Uspdigital",
-    "url": "https://uspdigital.usp.br/gr/admissao",
-    "snippet": "Clique aqui para acessar o roteiro de inscrição. Inscrito?",
-    "source": "uspdigital.usp.br",
-    "category": "universities",
-    "score": 69,
-    "status": "new",
-    "first_seen": "2026-08-17T11:25:52.728858+00:00",
-    "last_seen": "2026-12-18T16:37:33.312321+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 112,
@@ -4253,7 +4253,7 @@
     "score": 63,
     "status": "new",
     "first_seen": "2026-11-18T19:15:11.574563+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 106,
@@ -4309,7 +4309,7 @@
     "score": 62,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 45,
@@ -4323,7 +4323,77 @@
     "score": 62,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4327,
+    "fingerprint": "7271cd3ea106114eea7b333e6857a3c48052ae398d28cf1d7bde0d601873e012",
+    "title": "Vagas de De Conservação em São Paulo, SP | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-de-conservação-l-são-paulo,-sp-vagas.html",
+    "snippet": "Procure seu próximo emprego de De Conservação na Indeed.com entre Indeed.com vagas disponíveis",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 62,
+    "status": "new",
+    "first_seen": "2026-10-09T17:21:30.002213+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4418,
+    "fingerprint": "13e8a82cb8c7476b48bd43ce073c2d38709244c2fed8b263f31af46fab3d4977",
+    "title": "Vagas: conservação de Áreas verdes - São Paulo, SP - Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-conservação-de-Áreas-verdes-l-são-paulo,-sp-vagas.html?vjk=f0af765fc0dde434",
+    "snippet": "Estamos em busca de Auxiliares de Limpeza para atuar em laboratório de pesquisa, garantindo a higiene e conservação dos ambientes. Turnos disponíveis: Diurno e Noturno. Atividades: limpeza e organização das áreas internas, reposição de materiais de higiene, apoio nas rotinas de conservação do local. Requisitos:",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 62,
+    "status": "new",
+    "first_seen": "2026-10-12T20:08:20.578260+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4774,
+    "fingerprint": "3c7728653900b8d94b32ae9454762eee91906e7f372c45ffbdc68ddd0051f776",
+    "title": "209 vaga (s) de Conservação ambiental – São Paulo, SP",
+    "organization": "Glassdoor",
+    "url": "https://www.glassdoor.com.br/Vaga/conservação-ambiental-vagas-SRCH_IC2479061_KO0,21.htm",
+    "snippet": "Assistente de Documentação I São Paulo, São Paulo R$ 1.621 - R$ 3.900 (fornecido pela empresa) Candidatura rápida",
+    "source": "www.glassdoor.com.br",
+    "category": "environmental",
+    "score": 62,
+    "status": "new",
+    "first_seen": "2026-11-02T20:38:33.044841+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4775,
+    "fingerprint": "e68926ed1155c148cee328f34ea932f6c2ddec4b7fac829b4e5c58a88c20d925",
+    "title": "Vagas - Icas Conservation",
+    "organization": "Icasconservation",
+    "url": "https://www.icasconservation.org.br/vagas/",
+    "snippet": "Confira as vagas e editais abertos para integrar a equipe do ICAS e contribuir com a conservação da biodiversidade.",
+    "source": "www.icasconservation.org.br",
+    "category": "environmental",
+    "score": 62,
+    "status": "new",
+    "first_seen": "2026-11-02T20:38:33.044841+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6194,
+    "fingerprint": "0dacac4a006957e0e37780ae1b0dc5c8062d9a062d7a30e303c85d27cbbbaae9",
+    "title": "Vagas de Emprego de conservação em São Paulo - SP - Infojobs",
+    "organization": "Infojobs",
+    "url": "https://www.infojobs.com.br/vagas-de-emprego-conservação-em-sao-paulo,-sp.aspx",
+    "snippet": "1.554 Vagas de Emprego de Conservação em São Paulo - SP. Temos Novas Vagas Exclusivas para você. Cadastre seu currículo GRÁTIS.",
+    "source": "www.infojobs.com.br",
+    "category": "environmental",
+    "score": 62,
+    "status": "new",
+    "first_seen": "2026-12-15T08:19:09.159653+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 3910,
@@ -4340,34 +4410,6 @@
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
-    "id": 4418,
-    "fingerprint": "13e8a82cb8c7476b48bd43ce073c2d38709244c2fed8b263f31af46fab3d4977",
-    "title": "Vagas: conservação de Áreas verdes - São Paulo, SP - Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-conservação-de-Áreas-verdes-l-são-paulo,-sp-vagas.html?vjk=f0af765fc0dde434",
-    "snippet": "Estamos em busca de Auxiliares de Limpeza para atuar em laboratório de pesquisa, garantindo a higiene e conservação dos ambientes. Turnos disponíveis: Diurno e Noturno. Atividades: limpeza e organização das áreas internas, reposição de materiais de higiene, apoio nas rotinas de conservação do local. Requisitos:",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 62,
-    "status": "new",
-    "first_seen": "2026-10-12T20:08:20.578260+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 4774,
-    "fingerprint": "3c7728653900b8d94b32ae9454762eee91906e7f372c45ffbdc68ddd0051f776",
-    "title": "209 vaga (s) de Conservação ambiental – São Paulo, SP",
-    "organization": "Glassdoor",
-    "url": "https://www.glassdoor.com.br/Vaga/conservação-ambiental-vagas-SRCH_IC2479061_KO0,21.htm",
-    "snippet": "Assistente de Documentação I São Paulo, São Paulo R$ 1.621 - R$ 3.900 (fornecido pela empresa) Candidatura rápida",
-    "source": "www.glassdoor.com.br",
-    "category": "environmental",
-    "score": 62,
-    "status": "new",
-    "first_seen": "2026-11-02T20:38:33.044841+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
     "id": 5364,
     "fingerprint": "1437c861710b5649adb9dbe500f29e6e771bba6c4e15cf19e494360a29f05fc9",
     "title": "Vagas de Conservação E Restauração | Indeed",
@@ -4380,34 +4422,6 @@
     "status": "new",
     "first_seen": "2026-11-23T22:27:52.869487+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 6194,
-    "fingerprint": "0dacac4a006957e0e37780ae1b0dc5c8062d9a062d7a30e303c85d27cbbbaae9",
-    "title": "Vagas de Emprego de conservação em São Paulo - SP - Infojobs",
-    "organization": "Infojobs",
-    "url": "https://www.infojobs.com.br/vagas-de-emprego-conservação-em-sao-paulo,-sp.aspx",
-    "snippet": "1.554 Vagas de Emprego de Conservação em São Paulo - SP. Temos Novas Vagas Exclusivas para você. Cadastre seu currículo GRÁTIS.",
-    "source": "www.infojobs.com.br",
-    "category": "environmental",
-    "score": 62,
-    "status": "new",
-    "first_seen": "2026-12-15T08:19:09.159653+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 4775,
-    "fingerprint": "e68926ed1155c148cee328f34ea932f6c2ddec4b7fac829b4e5c58a88c20d925",
-    "title": "Vagas - Icas Conservation",
-    "organization": "Icasconservation",
-    "url": "https://www.icasconservation.org.br/vagas/",
-    "snippet": "Confira as vagas e editais abertos para integrar a equipe do ICAS e contribuir com a conservação da biodiversidade.",
-    "source": "www.icasconservation.org.br",
-    "category": "environmental",
-    "score": 62,
-    "status": "new",
-    "first_seen": "2026-11-02T20:38:33.044841+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
   },
   {
     "id": 38,
@@ -5023,20 +5037,6 @@
     "score": 62,
     "status": "new",
     "first_seen": "2026-09-14T16:48:23.623611+00:00",
-    "last_seen": "2026-10-09T17:21:30.002213+00:00"
-  },
-  {
-    "id": 4327,
-    "fingerprint": "7271cd3ea106114eea7b333e6857a3c48052ae398d28cf1d7bde0d601873e012",
-    "title": "Vagas de De Conservação em São Paulo, SP | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-de-conservação-l-são-paulo,-sp-vagas.html",
-    "snippet": "Agente de Asseio e Conservação - Bela Vista AMA Serviços Ltda. São Paulo, SP Assistência odontológica Vale-transporte Vale-alimentação Exibir vagas similares dessa empresa",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 62,
-    "status": "new",
-    "first_seen": "2026-10-09T17:21:30.002213+00:00",
     "last_seen": "2026-10-09T17:21:30.002213+00:00"
   },
   {
@@ -5933,7 +5933,7 @@
     "score": 61,
     "status": "new",
     "first_seen": "2026-07-24T12:19:05.010262+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 585,
@@ -5947,7 +5947,7 @@
     "score": 61,
     "status": "new",
     "first_seen": "2026-07-29T13:01:13.838108+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 6355,
@@ -5961,7 +5961,35 @@
     "score": 61,
     "status": "new",
     "first_seen": "2026-12-18T16:37:33.312321+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6447,
+    "fingerprint": "63b8e8a4cc7972f3fc178ef219a0433dba2df393ca19eefed8af5d9e03f065aa",
+    "title": "Vagas de Professor Remoto em São Paulo, SP | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-professor-remoto-l-são-paulo,-sp-vagas.html",
+    "snippet": "Estamos em busca de profissionais da área de Psicologia para atuação como professor conteudista em curso de pós-graduação em Engenharia de Segurança do Trabalho (100% EAD). O profissional será responsável pela produção de conteúdo didático voltado à interface entre comportamento humano, segurança e ambiente organizacional.",
+    "source": "br.indeed.com",
+    "category": "universities",
+    "score": 61,
+    "status": "new",
+    "first_seen": "2026-12-21T20:04:20.916285+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6540,
+    "fingerprint": "c6f80d9ec01328f641b8d06f416e80f16af1482c72ffe9126a0d3a7267ee8daa",
+    "title": "Concurso Universidade de São Paulo 2026 — 1 vaga de Professor ...",
+    "organization": "Atlaspublico",
+    "url": "https://atlaspublico.com.br/concursos/sp/universidade-de-sao-paulo-7305",
+    "snippet": "Dec 10, 2026 · Concurso da Universidade de São Paulo (SP) 2026: 1 vaga, cargos de Professor Titular. Edital e link oficial de inscrição.",
+    "source": "atlaspublico.com.br",
+    "category": "universities",
+    "score": 61,
+    "status": "new",
+    "first_seen": "2026-12-23T17:45:04.281930+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 6358,
@@ -5978,20 +6006,6 @@
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
-    "id": 6540,
-    "fingerprint": "c6f80d9ec01328f641b8d06f416e80f16af1482c72ffe9126a0d3a7267ee8daa",
-    "title": "Concurso Universidade de São Paulo 2026 — 1 vaga de Professor ...",
-    "organization": "Atlaspublico",
-    "url": "https://atlaspublico.com.br/concursos/sp/universidade-de-sao-paulo-7305",
-    "snippet": "Dec 10, 2026 · Concurso da Universidade de São Paulo (SP) 2026: 1 vaga, cargos de Professor Titular. Edital e link oficial de inscrição.",
-    "source": "atlaspublico.com.br",
-    "category": "universities",
-    "score": 61,
-    "status": "new",
-    "first_seen": "2026-12-23T17:45:04.281930+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
     "id": 3842,
     "fingerprint": "44c51498026604cf54c075d41d277e61f7fca08dad2bb91a73289e1d23c111ef",
     "title": "Vagas: sensoriamento remoto - São Paulo, SP - Indeed",
@@ -6003,20 +6017,6 @@
     "score": 61,
     "status": "new",
     "first_seen": "2026-09-25T15:44:36.446062+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
-    "id": 6447,
-    "fingerprint": "63b8e8a4cc7972f3fc178ef219a0433dba2df393ca19eefed8af5d9e03f065aa",
-    "title": "Vagas de Professor Remoto em São Paulo, SP | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-professor-remoto-l-são-paulo,-sp-vagas.html",
-    "snippet": "Estamos em busca de profissionais da área de Psicologia para atuação como professor conteudista em curso de pós-graduação em Engenharia de Segurança do Trabalho (100% EAD). O profissional será responsável pela produção de conteúdo didático voltado à interface entre comportamento humano, segurança e ambiente organizacional.",
-    "source": "br.indeed.com",
-    "category": "universities",
-    "score": 61,
-    "status": "new",
-    "first_seen": "2026-12-21T20:04:20.916285+00:00",
     "last_seen": "2026-12-21T20:04:20.916285+00:00"
   },
   {
@@ -6927,7 +6927,7 @@
     "score": 60,
     "status": "new",
     "first_seen": "2026-07-24T12:19:05.010262+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 811,
@@ -6951,11 +6951,11 @@
     "url": "https://www.glassdoor.com.br/Vaga/são-paulo-professor-de-biologia-vagas-SRCH_IL.0,9_IM1009_KO10,31.htm",
     "snippet": "Procure vagas de Professor de biologia em São Paulo. Veja salários e avaliações de empresas, além de 21 vagas abertas de Professor de biologia em São Paulo.",
     "source": "www.glassdoor.com.br",
-    "category": "schools",
+    "category": "universities",
     "score": 59,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5513,
@@ -7075,13 +7075,13 @@
     "title": "Vagas de Analista ambiental geoprocessamento em Home office ...",
     "organization": "Br",
     "url": "https://br.jooble.org/vagas-de-emprego-analista-ambiental-geoprocessamento/Home-office",
-    "snippet": "Vagas de Analista ambiental geoprocessamento em Home office: mais de 672 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
+    "snippet": "Vagas de Analista ambiental geoprocessamento em Home office: mais de 824 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
     "source": "br.jooble.org",
     "category": "environmental",
     "score": 57,
     "status": "new",
     "first_seen": "2026-10-05T19:31:01.608667+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5733,
@@ -7294,6 +7294,20 @@
     "last_seen": "2026-07-24T12:19:05.010262+00:00"
   },
   {
+    "id": 3835,
+    "fingerprint": "3d974d4cd881f6dbef3255678db96581d4e955170a2b3fdc9f1f8c8ad9229549",
+    "title": "Vagas: de geoprocessamento - Estado de São Paulo",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-de-geoprocessamento-l-estado-de-são-paulo-vagas.html?vjk=44b348dfff2a33e4",
+    "snippet": "Pesquise entre 47 vagas abertas em Estado de São Paulo.",
+    "source": "br.indeed.com",
+    "category": "universities",
+    "score": 55,
+    "status": "new",
+    "first_seen": "2026-09-25T15:44:36.446062+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
     "id": 578,
     "fingerprint": "a3c91dc7d1a44be2e19269d38f10dc68725acae376f08de9ce5ffc63ca92549b",
     "title": "Concursos com vagas para Professor - Geoprocessamento",
@@ -7320,20 +7334,6 @@
     "status": "new",
     "first_seen": "2026-11-18T19:15:11.574563+00:00",
     "last_seen": "2026-12-03T13:07:45.735513+00:00"
-  },
-  {
-    "id": 3835,
-    "fingerprint": "3d974d4cd881f6dbef3255678db96581d4e955170a2b3fdc9f1f8c8ad9229549",
-    "title": "Vagas: de geoprocessamento - Estado de São Paulo - Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-de-geoprocessamento-l-estado-de-são-paulo-vagas.html?vjk=44b348dfff2a33e4",
-    "snippet": "Descrição da Vaga: Estamos em busca de um Assistente para integrar nossa equipe. Confira abaixo as responsabilidades e requisitos para a vaga: Responsabilidades: Criação de rotinas de geoprocessamento; Atendimento ao cliente e às demais partes envolvidas; Automatização de cálculos e processos; Manutenção de aplicações do Arcgis Online; Manutenção de Banco de Dados Espaciais ...",
-    "source": "br.indeed.com",
-    "category": "universities",
-    "score": 55,
-    "status": "new",
-    "first_seen": "2026-09-25T15:44:36.446062+00:00",
-    "last_seen": "2026-09-28T18:30:33.924097+00:00"
   },
   {
     "id": 2235,
@@ -7397,13 +7397,13 @@
     "title": "Vagas de Professor De Biologia em São Paulo, São Paulo ...",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/professor-de-biologia-vagas-são-paulo",
-    "snippet": "As 100 melhores vagas de Professor De Biologia hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor De...",
+    "snippet": "As 106 melhores vagas de Professor De Biologia hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor De...",
     "source": "br.linkedin.com",
     "category": "schools",
     "score": 53,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 78,
@@ -7411,13 +7411,13 @@
     "title": "Vagas de emprego Professor de biologia São Paulo (estado)",
     "organization": "Br",
     "url": "https://br.jooble.org/vagas-de-emprego-professor-de-biologia/São-Paulo-(estado)",
-    "snippet": "Responsabilidades e atribuições • Planejar e ministrar aulas de Biologia/ Física/ Química para as séries do Ensino Médio, alinhadas à BNCC e ao currículo da escola.",
+    "snippet": "Vagas de Professor de biologia em São Paulo (estado): mais de 2.012 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
     "source": "br.jooble.org",
     "category": "schools",
     "score": 53,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 139,
@@ -7425,13 +7425,13 @@
     "title": "Vagas: professor de biologia - São Paulo, SP - Indeed",
     "organization": "Br",
     "url": "https://br.indeed.com/q-professor-de-biologia-l-são-paulo,-sp-vagas.html",
-    "snippet": "Encontre 2 vagas de Professor De Biologia em São Paulo, SP. Confira novas oportunidades e candidate-se hoje.",
+    "snippet": "Encontre 6 vagas de Professor De Biologia em São Paulo, SP. Confira novas oportunidades e candidate-se hoje.",
     "source": "br.indeed.com",
     "category": "schools",
     "score": 53,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 153,
@@ -7441,25 +7441,11 @@
     "url": "https://www.catho.com.br/vagas/professor-de-biologia/sao-paulo-sp/",
     "snippet": "Vagas de emprego para Professor de biologia em São Paulo, SP. 17 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
     "source": "www.catho.com.br",
-    "category": "universities",
-    "score": 53,
-    "status": "new",
-    "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 2952,
-    "fingerprint": "50907a95ad6d1618f7872486a2b37b8314ebb0c91a973ff2ccd23e107864ccfd",
-    "title": "Vagas de emprego de Professor de biologia em São Paulo | Catho",
-    "organization": "Catho",
-    "url": "https://www.catho.com.br/vagas/professor-de-biologia/sp/",
-    "snippet": "Vagas de emprego para Professor de biologia em São Paulo. 21 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
-    "source": "www.catho.com.br",
     "category": "schools",
     "score": 53,
     "status": "new",
-    "first_seen": "2026-09-07T16:17:54.260484+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "first_seen": "2026-07-22T12:25:17.372839+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 296,
@@ -7473,7 +7459,21 @@
     "score": 53,
     "status": "new",
     "first_seen": "2026-07-24T12:19:05.010262+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 2952,
+    "fingerprint": "50907a95ad6d1618f7872486a2b37b8314ebb0c91a973ff2ccd23e107864ccfd",
+    "title": "Vagas de emprego de Professor de biologia em São Paulo | Catho",
+    "organization": "Catho",
+    "url": "https://www.catho.com.br/vagas/professor-de-biologia/sp/",
+    "snippet": "Vagas de emprego para Professor de biologia em São Paulo. 21 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "source": "www.catho.com.br",
+    "category": "universities",
+    "score": 53,
+    "status": "new",
+    "first_seen": "2026-09-07T16:17:54.260484+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 1040,
@@ -8187,7 +8187,21 @@
     "score": 51,
     "status": "new",
     "first_seen": "2026-08-05T12:52:42.459664+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 1881,
+    "fingerprint": "030822e0f5f25be659be4388904fe1008ab6dd1dec2adbeb125addda943228f6",
+    "title": "Vagas: professor biologia - Estado de São Paulo - Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-professor-biologia-l-estado-de-são-paulo-vagas.html?vjk=b3e6ef6cdda522e2",
+    "snippet": "Procure seu próximo emprego de Professor Biologia na Indeed.com entre Indeed.com vagas disponíveis",
+    "source": "br.indeed.com",
+    "category": "universities",
+    "score": 51,
+    "status": "new",
+    "first_seen": "2026-08-17T11:25:52.728858+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 6470,
@@ -8482,20 +8496,6 @@
     "status": "new",
     "first_seen": "2026-11-11T18:24:38.233462+00:00",
     "last_seen": "2026-11-30T23:55:49.676203+00:00"
-  },
-  {
-    "id": 1881,
-    "fingerprint": "030822e0f5f25be659be4388904fe1008ab6dd1dec2adbeb125addda943228f6",
-    "title": "Vagas: professor biologia - Estado de São Paulo - Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-professor-biologia-l-estado-de-são-paulo-vagas.html?vjk=b3e6ef6cdda522e2",
-    "snippet": "Procure seu próximo emprego de Professor Biologia na Indeed.com entre Indeed.com vagas disponíveis",
-    "source": "br.indeed.com",
-    "category": "schools",
-    "score": 51,
-    "status": "new",
-    "first_seen": "2026-08-17T11:25:52.728858+00:00",
-    "last_seen": "2026-11-18T19:15:11.574563+00:00"
   },
   {
     "id": 105,
@@ -8985,7 +8985,21 @@
     "score": 50,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 50,
+    "fingerprint": "b3e6a15817643fac41de788ffbc2720396de27693396e81a57f65207257bce3a",
+    "title": "Vagas de Ecologia em Brasil (2,000+ vagas) | LinkedIn",
+    "organization": "Br",
+    "url": "https://br.linkedin.com/jobs/ecologia-vagas",
+    "snippet": "As 2,000+ melhores vagas de Ecologia hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Ecologia todos os dias.",
+    "source": "br.linkedin.com",
+    "category": "environmental",
+    "score": 50,
+    "status": "new",
+    "first_seen": "2026-07-22T12:25:17.372839+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 221,
@@ -9000,20 +9014,6 @@
     "status": "new",
     "first_seen": "2026-07-24T12:19:05.010262+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 50,
-    "fingerprint": "b3e6a15817643fac41de788ffbc2720396de27693396e81a57f65207257bce3a",
-    "title": "Vagas de Ecologia em Brasil (2,000+ vagas) | LinkedIn",
-    "organization": "Br",
-    "url": "https://br.linkedin.com/jobs/ecologia-vagas",
-    "snippet": "As 2,000+ melhores vagas de Ecologia hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Ecologia todos os dias.",
-    "source": "br.linkedin.com",
-    "category": "environmental",
-    "score": 50,
-    "status": "new",
-    "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
   },
   {
     "id": 49,
@@ -9293,7 +9293,7 @@
     "score": 48,
     "status": "new",
     "first_seen": "2026-11-18T19:15:11.574563+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 52,
@@ -9363,7 +9363,7 @@
     "score": 46,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 292,
@@ -9377,7 +9377,7 @@
     "score": 46,
     "status": "new",
     "first_seen": "2026-07-24T12:19:05.010262+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 410,
@@ -9391,7 +9391,63 @@
     "score": 46,
     "status": "new",
     "first_seen": "2026-07-27T13:39:36.802639+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 601,
+    "fingerprint": "89016c6b6efa2fa707696389228b0fac710941ccc4d603cc6da488a5eacc1e67",
+    "title": "Vagas de Professor universitario (Urgente!) - 2026 - Jooble",
+    "organization": "Br",
+    "url": "https://br.jooble.org/vagas-de-emprego-professor-universitario",
+    "snippet": "Vagas de Professor universitario: mais de 3.419 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
+    "source": "br.jooble.org",
+    "category": "universities",
+    "score": 46,
+    "status": "new",
+    "first_seen": "2026-07-29T13:01:13.838108+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 2245,
+    "fingerprint": "340158ec1c54a8da204efa3651c89477b1aa42b85ced0d49c1a12cfb32e4ce7b",
+    "title": "Vagas de Professor Particular em São Paulo, São Paulo, Brasil ...",
+    "organization": "Br",
+    "url": "https://br.linkedin.com/jobs/professor-particular-vagas-são-paulo",
+    "snippet": "As 339 melhores vagas de Professor Particular hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor...",
+    "source": "br.linkedin.com",
+    "category": "universities",
+    "score": 46,
+    "status": "new",
+    "first_seen": "2026-08-24T11:28:30.427281+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 5032,
+    "fingerprint": "7aa8a1a2730fc52bc7f89e185a2d564020abf2cb446a51623b62cb3878e5ddb5",
+    "title": "Unifesp - SP abre vaga para professor na área de ecologia de ...",
+    "organization": "Pciconcursos",
+    "url": "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-na-area-de-ecologia-de-paisagem",
+    "snippet": "A Universidade Federal de São Paulo (Unifesp) abriu um Processo Seletivo Simplificado para preencher uma vaga de professor substituto no campus de Diadema, com exigência de graduação e doutorado.",
+    "source": "www.pciconcursos.com.br",
+    "category": "universities",
+    "score": 46,
+    "status": "new",
+    "first_seen": "2026-11-11T18:24:38.233462+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6363,
+    "fingerprint": "01f4137adddbbed20b23c0455b185c357cd3137277547d1d1a6d06039ff21ce4",
+    "title": "Professor Substituto em Ecologia de Paisagem - Unifesp",
+    "organization": "Carreiras",
+    "url": "https://carreiras.idomed.com.br/oportunidades/professor-substituto-em-ecologia-de-paisagem-unifesp/",
+    "snippet": "A Universidade Federal de São Paulo (Unifesp) abriu processo seletivo para a contratação de professor substituto na área de Ciências Ambientais/Ecologia de Paisagem, com atuação no campus de Diadema.",
+    "source": "carreiras.idomed.com.br",
+    "category": "universities",
+    "score": 46,
+    "status": "new",
+    "first_seen": "2026-12-18T16:37:33.312321+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5700,
@@ -9408,34 +9464,6 @@
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
-    "id": 6363,
-    "fingerprint": "01f4137adddbbed20b23c0455b185c357cd3137277547d1d1a6d06039ff21ce4",
-    "title": "Professor Substituto em Ecologia de Paisagem - Unifesp",
-    "organization": "Carreiras",
-    "url": "https://carreiras.idomed.com.br/oportunidades/professor-substituto-em-ecologia-de-paisagem-unifesp/",
-    "snippet": "A Universidade Federal de São Paulo (Unifesp) abriu processo seletivo para a contratação de professor substituto na área de Ciências Ambientais/Ecologia de Paisagem, com atuação no campus de Diadema.",
-    "source": "carreiras.idomed.com.br",
-    "category": "universities",
-    "score": 46,
-    "status": "new",
-    "first_seen": "2026-12-18T16:37:33.312321+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 2245,
-    "fingerprint": "340158ec1c54a8da204efa3651c89477b1aa42b85ced0d49c1a12cfb32e4ce7b",
-    "title": "Vagas de Professor Particular em São Paulo, São Paulo, Brasil ...",
-    "organization": "Br",
-    "url": "https://br.linkedin.com/jobs/professor-particular-vagas-são-paulo",
-    "snippet": "As 348 melhores vagas de Professor Particular hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor...",
-    "source": "br.linkedin.com",
-    "category": "universities",
-    "score": 46,
-    "status": "new",
-    "first_seen": "2026-08-24T11:28:30.427281+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
     "id": 3571,
     "fingerprint": "ddf0dd32899d293e8ca0f98af1d7f9300bb3fd14bd45dbed26846e205a8862f0",
     "title": "Vagas de Professor em São Paulo, SP | Indeed",
@@ -9448,20 +9476,6 @@
     "status": "new",
     "first_seen": "2026-09-18T14:48:01.246728+00:00",
     "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
-    "id": 5032,
-    "fingerprint": "7aa8a1a2730fc52bc7f89e185a2d564020abf2cb446a51623b62cb3878e5ddb5",
-    "title": "Unifesp - SP abre vaga para professor na área de ecologia de ...",
-    "organization": "Pciconcursos",
-    "url": "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-na-area-de-ecologia-de-paisagem",
-    "snippet": "A Universidade Federal de São Paulo (Unifesp) abriu um Processo Seletivo Simplificado para preencher uma vaga de professor substituto no campus de Diadema, com exigência de graduação e doutorado.",
-    "source": "www.pciconcursos.com.br",
-    "category": "universities",
-    "score": 46,
-    "status": "new",
-    "first_seen": "2026-11-11T18:24:38.233462+00:00",
-    "last_seen": "2026-12-18T16:37:33.312321+00:00"
   },
   {
     "id": 83,
@@ -9658,20 +9672,6 @@
     "status": "new",
     "first_seen": "2026-11-25T20:23:20.020022+00:00",
     "last_seen": "2026-11-27T19:48:48.458336+00:00"
-  },
-  {
-    "id": 601,
-    "fingerprint": "89016c6b6efa2fa707696389228b0fac710941ccc4d603cc6da488a5eacc1e67",
-    "title": "Vagas de Professor universitario (Urgente!) - 2026 - Jooble",
-    "organization": "Br",
-    "url": "https://br.jooble.org/vagas-de-emprego-professor-universitario",
-    "snippet": "Vagas de Professor universitario: mais de 4.376 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
-    "source": "br.jooble.org",
-    "category": "universities",
-    "score": 46,
-    "status": "new",
-    "first_seen": "2026-07-29T13:01:13.838108+00:00",
-    "last_seen": "2026-11-18T19:15:11.574563+00:00"
   },
   {
     "id": 85,
@@ -10911,13 +10911,13 @@
     "title": "Vagas de Professor De Geografia em São Paulo, São Paulo ...",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/professor-de-geografia-vagas-são-paulo",
-    "snippet": "As 243 melhores vagas de Professor De Geografia hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor De...",
+    "snippet": "As 248 melhores vagas de Professor De Geografia hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Professor De...",
     "source": "br.linkedin.com",
     "category": "universities",
     "score": 43,
     "status": "new",
     "first_seen": "2026-08-28T21:19:46.067061+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 4593,
@@ -10931,7 +10931,35 @@
     "score": 43,
     "status": "new",
     "first_seen": "2026-10-23T15:38:50.430077+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 5080,
+    "fingerprint": "eb318fc9a8f54379619a8f252eb8857d19d9120017785f720acd047dc036d637",
+    "title": "Vagas de emprego de Geoprocessamento em São Paulo, SP | Catho",
+    "organization": "Catho",
+    "url": "https://www.catho.com.br/vagas/geoprocessamento/sao-paulo-sp/",
+    "snippet": "Vagas de emprego para Geoprocessamento em São Paulo, SP. 15 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "source": "www.catho.com.br",
+    "category": "universities",
+    "score": 43,
+    "status": "new",
+    "first_seen": "2026-11-16T20:49:16.057238+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6628,
+    "fingerprint": "af40de31f98b98d2aebf02b79517579bd9310f341343e457a698efb7e61faacd",
+    "title": "Vagas de emprego de Professor geografia em São Paulo, SP | Catho",
+    "organization": "Catho",
+    "url": "https://www.catho.com.br/vagas/professor-geografia/sao-paulo-sp/",
+    "snippet": "Vagas de emprego para Professor geografia em São Paulo, SP. 24 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "source": "www.catho.com.br",
+    "category": "universities",
+    "score": 43,
+    "status": "new",
+    "first_seen": "2026-12-25T17:29:49.807775+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5018,
@@ -10988,20 +11016,6 @@
     "status": "new",
     "first_seen": "2026-10-07T17:41:23.236859+00:00",
     "last_seen": "2026-12-18T16:37:33.312321+00:00"
-  },
-  {
-    "id": 5080,
-    "fingerprint": "eb318fc9a8f54379619a8f252eb8857d19d9120017785f720acd047dc036d637",
-    "title": "Vagas de emprego de Geoprocessamento em São Paulo, SP | Catho",
-    "organization": "Catho",
-    "url": "https://www.catho.com.br/vagas/geoprocessamento/sao-paulo-sp/",
-    "snippet": "Vagas de emprego para Geoprocessamento em São Paulo, SP. 15 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
-    "source": "www.catho.com.br",
-    "category": "universities",
-    "score": 43,
-    "status": "new",
-    "first_seen": "2026-11-16T20:49:16.057238+00:00",
-    "last_seen": "2026-12-15T08:19:09.159653+00:00"
   },
   {
     "id": 6229,
@@ -11869,49 +11883,49 @@
     "score": 42,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 493,
     "fingerprint": "b401bd4a6ba327c3a99a1b486f5a37da4b87af16ee3944c7fd2565ef3fe8038c",
-    "title": "Vagas de Gis em Brasil (896 vagas) | LinkedIn",
+    "title": "Vagas de Gis em Brasil (907 vagas) | LinkedIn",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/gis-vagas",
-    "snippet": "As 896 melhores vagas de Gis hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Gis todos os dias.",
+    "snippet": "As 907 melhores vagas de Gis hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Gis todos os dias.",
     "source": "br.linkedin.com",
     "category": "environmental",
     "score": 42,
     "status": "new",
     "first_seen": "2026-07-29T13:01:13.838108+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 655,
     "fingerprint": "e5147cb60263a7c1ee03e519dabf346a053f2ec8dc387e904e55b6c93eadd20b",
-    "title": "Vagas de Analista Gis em Brasil (690 vagas) | LinkedIn",
+    "title": "Vagas de Analista Gis em Brasil (705 vagas) | LinkedIn",
     "organization": "Br",
     "url": "https://br.linkedin.com/jobs/analista-gis-vagas",
-    "snippet": "As 690 melhores vagas de Analista Gis hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Analista Gis todos os dias.",
+    "snippet": "As 705 melhores vagas de Analista Gis hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Analista Gis todos os dias.",
     "source": "br.linkedin.com",
     "category": "environmental",
     "score": 42,
     "status": "new",
     "first_seen": "2026-07-31T12:56:08.948566+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 3275,
     "fingerprint": "8dcaa840501e055d837d0e2af537de967886b6950d6e602ecf0b77f3b172eb5d",
-    "title": "13 vagas de analista ambiental – Trabalho remoto - home ...",
+    "title": "20 vagas de analista ambiental – Trabalho remoto - home ...",
     "organization": "Glassdoor",
     "url": "https://www.glassdoor.com.br/Vaga/home-office-trabalho-remoto-analista-ambiental-vagas-SRCH_FW0,11_IL.12,27_IS12226_KO28,46.htm",
-    "snippet": "Encontre a vaga perfeita de Analista ambiental em Trabalho remoto para trabalhar em casa. Veja salários e avaliações de empresas, além de 13 vagas home office abertas para Analista ambiental em Trabalho remoto.",
+    "snippet": "Encontre a vaga perfeita de Analista ambiental em Trabalho remoto para trabalhar em casa. Veja salários e avaliações de empresas, além de 20 vagas home office abertas para Analista ambiental em Trabalho remoto.",
     "source": "www.glassdoor.com.br",
     "category": "environmental",
     "score": 42,
     "status": "new",
     "first_seen": "2026-09-14T16:48:23.623611+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 4049,
@@ -12807,7 +12821,189 @@
     "score": 40,
     "status": "new",
     "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 224,
+    "fingerprint": "f257de5bad4f946e1feb3f26911cee7d2691ef61636aa6efd7bced971e523ffa",
+    "title": "Vagas de Meio Ambiente em São Paulo, SP | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-meio-ambiente-l-são-paulo,-sp-vagas.html",
+    "snippet": "Valorizamos profissionais que querem crescer, inovar e fazer a diferença em um ambiente que transforma vidas. Dar suporte a programas de educação ambiental.",
+    "source": "br.indeed.com",
+    "category": "universities",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-07-24T12:19:05.010262+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 370,
+    "fingerprint": "dc3be926985d369965d09c85565345880302dc43ac2272de6aef726ab9abc770",
+    "title": "Vagas de Planejamento Urbano em Brasil (1,000+ vagas) | LinkedIn",
+    "organization": "Br",
+    "url": "https://br.linkedin.com/jobs/planejamento-urbano-vagas",
+    "snippet": "As 1,000+ melhores vagas de Planejamento Urbano hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Planejamento Urbano todos os dias.",
+    "source": "br.linkedin.com",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-07-27T13:39:36.802639+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 2664,
+    "fingerprint": "a7b7c9f7949fa0253128dc4db407a2c5ab2e64947f969c5082ddd4cdd59ff50f",
+    "title": "Trabalhe Conosco - The Nature Conservancy",
+    "organization": "Tnc",
+    "url": "https://www.tnc.org.br/conecte-se/trabalhe-conosco/",
+    "snippet": "Junte-se a nós enquanto impactamos a conservação em todos os 50 estados e em 72 países ao redor do mundo! Seja qual for sua especialidade, você encontrará uma carreira em um ambiente que incentiva a inovação, a colaboração e o desenvolvimento profissional.",
+    "source": "www.tnc.org.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-09-02T14:59:26.105137+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 3932,
+    "fingerprint": "bd028253e31a3096916e868f7da69fb406acd0068de5016f6a8e035009a6bb29",
+    "title": "Vagas de Ongs em São Paulo, SP (Urgente!) - 2026 - Jooble",
+    "organization": "Br",
+    "url": "https://br.jooble.org/vagas-de-emprego-ongs/São-Paulo,-SP",
+    "snippet": "Vagas de Ongs em São Paulo, SP: mais de 21 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
+    "source": "br.jooble.org",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-09-28T18:30:33.924097+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4134,
+    "fingerprint": "abee370623b41cd0d434b02ae233dde9429d951862a4fb93ec9296a047fa23f1",
+    "title": "Vagas de emprego para planejamento | Vagas.com",
+    "organization": "Vagas",
+    "url": "https://www.vagas.com.br/vagas-de-planejamento",
+    "snippet": "Nov 30, 2026 · Vagas de emprego para planejamento e oportunidade de trabalho hoje. Cadastre grátis seu currículo agora no maior site de empregos do Brasil!",
+    "source": "www.vagas.com.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-10-05T19:31:01.608667+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4135,
+    "fingerprint": "e56bb991d19e52915bc9012a339bbb5aed4ed7e1b622ff81d6776d9de7b2ceb4",
+    "title": "SEPLAG abre processo seletivo para Coordenadoria de ...",
+    "organization": "Gestrio",
+    "url": "https://www.gestrio.org.br/post/vaga-seplag-planejamento-territorial",
+    "snippet": "A Superintendência de Planejamento de Longo Prazo (SUPPLP) da SEPLAG-RJ abriu processo seletivo para a Coordenadoria de Planejamento Territorial, com atuação na implementação e no monitoramento do Plano Estratégico de Desenvolvimento Econômico e Social do Estado (PEDES).",
+    "source": "www.gestrio.org.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-10-05T19:31:01.608667+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4436,
+    "fingerprint": "5fcb55c0cef1df6040d9ec59c07eb4a2bed12a47a8c29379d3da677a25acf6f0",
+    "title": "Vagas de emprego de Ong em São Paulo, SP | Catho",
+    "organization": "Catho",
+    "url": "https://www.catho.com.br/vagas/ong/sao-paulo-sp/",
+    "snippet": "Vagas de emprego para Ong em São Paulo, SP. 22 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "source": "www.catho.com.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-10-12T20:08:20.578260+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6204,
+    "fingerprint": "9a8f560d798f4875244198ad05eaf1d076809652e8eb6c31796006d02a2b2e7c",
+    "title": "Vagas de Ong em São Paulo, SP | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-ong-l-são-paulo,-sp-vagas.html?vjk=85e4cbadb141cfde",
+    "snippet": "Pesquise entre 70 vagas abertas em São Paulo, SP.",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-15T08:19:09.159653+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6310,
+    "fingerprint": "b2f0ed03d92d030fd8a0c90b18edba2146ceb49b7c344afa9dcc4434d7f8d00d",
+    "title": "Vagas: técnico de planejamento - Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-técnico-de-planejamento-vagas.html",
+    "snippet": "Descrição completa da vaga Comprometimento, integridade, comunicação efetiva, trabalho em equipe, responsabilidade social e ambiental são competências indispensáveis para a vaga.",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-18T16:37:33.312321+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6314,
+    "fingerprint": "b3d3b05693d419de55ef912e849a133d93eb1530c1d574c98641f726186b884b",
+    "title": "Vagas - Plan International Brasil",
+    "organization": "Plan",
+    "url": "https://plan.org.br/vagas/",
+    "snippet": "Confira as oportunidades de emprego e os editais abertos da Plan International Brasil e faça parte da nossa luta pela igualdade.",
+    "source": "plan.org.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-18T16:37:33.312321+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6417,
+    "fingerprint": "dd2c161cd4f6968797773601bfe1e35f71055064aded80df63e552da2b8a1076",
+    "title": "32 vagas de emprego disponíveis hoje (21 de Maio de 2023 ...",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-planejamento-territorial-vagas.html",
+    "snippet": "Experiência de trabalho nas regiões amazônicas ou no Nordeste do Brasil será um diferencial.",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-21T20:04:20.916285+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6512,
+    "fingerprint": "ecc70d130de072be535d241ef7c2d7f779397948b6520a6959e9f704c1f84633",
+    "title": "Vagas de emprego para ambiental em São Paulo | Vagas.com",
+    "organization": "Vagas",
+    "url": "https://www.vagas.com.br/vagas-de-ambiental-em-sao-paulo",
+    "snippet": "Sep 16, 2026 · Vagas de emprego para ambiental em São Paulo e oportunidade de trabalho hoje. Cadastre grátis seu currículo agora no maior site de empregos do Brasil!",
+    "source": "www.vagas.com.br",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-23T17:45:04.281930+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 6516,
+    "fingerprint": "d79e364da78b05243bf6c5f2d6a64214006e5dd344b4cfd041b489af836db7a7",
+    "title": "Vagas de Educador Ambiental em São Paulo, SP | Indeed",
+    "organization": "Br",
+    "url": "https://br.indeed.com/q-educador-ambiental-l-são-paulo,-sp-vagas.html",
+    "snippet": "Empresa de serviços ambientais busca profissional Educador Social em São Paulo (Barra Funda). São 14 anos de história transformando vidas, criando e implantando soluções para empresas que acreditam em um Brasil socialmente, ambientalmente e economicamente sustentável. A Poweresco cria, implanta, gere e avalia os resultados de projetos de sustentabilidade social econômica e ambiental ...",
+    "source": "br.indeed.com",
+    "category": "environmental",
+    "score": 40,
+    "status": "new",
+    "first_seen": "2026-12-23T17:45:04.281930+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 66,
@@ -12824,34 +13020,6 @@
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
-    "id": 224,
-    "fingerprint": "f257de5bad4f946e1feb3f26911cee7d2691ef61636aa6efd7bced971e523ffa",
-    "title": "Vagas de Meio Ambiente em São Paulo, SP | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-meio-ambiente-l-são-paulo,-sp-vagas.html",
-    "snippet": "Valorizamos profissionais que querem crescer, inovar e fazer a diferença em um ambiente que transforma vidas. Dar suporte a programas de educação ambiental.",
-    "source": "br.indeed.com",
-    "category": "universities",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-07-24T12:19:05.010262+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 370,
-    "fingerprint": "dc3be926985d369965d09c85565345880302dc43ac2272de6aef726ab9abc770",
-    "title": "Vagas de Planejamento Urbano em Brasil (1,000+ vagas) | LinkedIn",
-    "organization": "Br",
-    "url": "https://br.linkedin.com/jobs/planejamento-urbano-vagas",
-    "snippet": "As 1,000+ melhores vagas de Planejamento Urbano hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Planejamento Urbano todos os dias.",
-    "source": "br.linkedin.com",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-07-27T13:39:36.802639+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
     "id": 1028,
     "fingerprint": "a8a78a030e2c6c6df0a39a3271a812a96ea3c5cda939e4bf4991f3740ca93e30",
     "title": "Vagas de Ong ambiental (Urgente!) - 2026 - Jooble",
@@ -12863,48 +13031,6 @@
     "score": 40,
     "status": "new",
     "first_seen": "2026-08-05T12:52:42.459664+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 2664,
-    "fingerprint": "a7b7c9f7949fa0253128dc4db407a2c5ab2e64947f969c5082ddd4cdd59ff50f",
-    "title": "Trabalhe Conosco - The Nature Conservancy",
-    "organization": "Tnc",
-    "url": "https://www.tnc.org.br/conecte-se/trabalhe-conosco/",
-    "snippet": "Junte-se a nós enquanto impactamos a conservação em todos os 50 estados e em 72 países ao redor do mundo! Seja qual for sua especialidade, você encontrará uma carreira em um ambiente que incentiva a inovação, a colaboração e o desenvolvimento profissional.",
-    "source": "www.tnc.org.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-09-02T14:59:26.105137+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 4134,
-    "fingerprint": "abee370623b41cd0d434b02ae233dde9429d951862a4fb93ec9296a047fa23f1",
-    "title": "Vagas de emprego para planejamento | Vagas.com",
-    "organization": "Vagas",
-    "url": "https://www.vagas.com.br/vagas-de-planejamento",
-    "snippet": "Nov 30, 2026 · Vagas de emprego para planejamento e oportunidade de trabalho hoje. Cadastre grátis seu currículo agora no maior site de empregos do Brasil!",
-    "source": "www.vagas.com.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-10-05T19:31:01.608667+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 4135,
-    "fingerprint": "e56bb991d19e52915bc9012a339bbb5aed4ed7e1b622ff81d6776d9de7b2ceb4",
-    "title": "SEPLAG abre processo seletivo para Coordenadoria de ...",
-    "organization": "Gestrio",
-    "url": "https://www.gestrio.org.br/post/vaga-seplag-planejamento-territorial",
-    "snippet": "A Superintendência de Planejamento de Longo Prazo (SUPPLP) da SEPLAG-RJ abriu processo seletivo para a Coordenadoria de Planejamento Territorial, com atuação na implementação e no monitoramento do Plano Estratégico de Desenvolvimento Econômico e Social do Estado (PEDES).",
-    "source": "www.gestrio.org.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-10-05T19:31:01.608667+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
@@ -12950,62 +13076,6 @@
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
-    "id": 6204,
-    "fingerprint": "9a8f560d798f4875244198ad05eaf1d076809652e8eb6c31796006d02a2b2e7c",
-    "title": "Vagas de Ong em São Paulo, SP | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-ong-l-são-paulo,-sp-vagas.html?vjk=85e4cbadb141cfde",
-    "snippet": "Pesquise entre 70 vagas abertas em São Paulo, SP.",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-15T08:19:09.159653+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 6310,
-    "fingerprint": "b2f0ed03d92d030fd8a0c90b18edba2146ceb49b7c344afa9dcc4434d7f8d00d",
-    "title": "Vagas: técnico de planejamento - Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-técnico-de-planejamento-vagas.html",
-    "snippet": "Aqui no Brasil, atuamos nos segmentos de óleo & gás onshore e offshore, mineração, metais, indústria pesada, infraestrutura e fabricação de painéis elétricos.",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-18T16:37:33.312321+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 6512,
-    "fingerprint": "ecc70d130de072be535d241ef7c2d7f779397948b6520a6959e9f704c1f84633",
-    "title": "Vagas de emprego para ambiental em São Paulo | Vagas.com",
-    "organization": "Vagas",
-    "url": "https://www.vagas.com.br/vagas-de-ambiental-em-sao-paulo",
-    "snippet": "Sep 16, 2026 · Vagas de emprego para ambiental em São Paulo e oportunidade de trabalho hoje. Cadastre grátis seu currículo agora no maior site de empregos do Brasil!",
-    "source": "www.vagas.com.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-23T17:45:04.281930+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 6516,
-    "fingerprint": "d79e364da78b05243bf6c5f2d6a64214006e5dd344b4cfd041b489af836db7a7",
-    "title": "Vagas de Educador Ambiental em São Paulo, SP | Indeed",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-educador-ambiental-l-são-paulo,-sp-vagas.html",
-    "snippet": "Empresa de serviços ambientais busca profissional Educador Social em São Paulo (Barra Funda). São 14 anos de história transformando vidas, criando e implantando soluções para empresas que acreditam em um Brasil socialmente, ambientalmente e economicamente sustentável. A Poweresco cria, implanta, gere e avalia os resultados de projetos de sustentabilidade social econômica e ambiental ...",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-23T17:45:04.281930+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
     "id": 5155,
     "fingerprint": "8cb2c24f08b94db046e85deeda18391bd6ca1aaaacb478cc03776805c36a284b",
     "title": "Vagas de emprego de Area meio ambiente em São Paulo, SP | Catho",
@@ -13017,34 +13087,6 @@
     "score": 40,
     "status": "new",
     "first_seen": "2026-11-18T19:15:11.574563+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
-    "id": 6314,
-    "fingerprint": "b3d3b05693d419de55ef912e849a133d93eb1530c1d574c98641f726186b884b",
-    "title": "Vagas - Plan International Brasil",
-    "organization": "Plan",
-    "url": "https://plan.org.br/vagas/",
-    "snippet": "Confira as oportunidades de emprego e os editais abertos da Plan International Brasil e faça parte da nossa luta pela igualdade.",
-    "source": "plan.org.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-18T16:37:33.312321+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
-    "id": 6417,
-    "fingerprint": "dd2c161cd4f6968797773601bfe1e35f71055064aded80df63e552da2b8a1076",
-    "title": "32 vagas de emprego disponíveis hoje (21 de Maio de 2023 ...",
-    "organization": "Br",
-    "url": "https://br.indeed.com/q-planejamento-territorial-vagas.html",
-    "snippet": "Experiência de trabalho nas regiões amazônicas ou no Nordeste do Brasil será um diferencial.",
-    "source": "br.indeed.com",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-12-21T20:04:20.916285+00:00",
     "last_seen": "2026-12-21T20:04:20.916285+00:00"
   },
   {
@@ -13734,20 +13776,6 @@
     "last_seen": "2026-12-03T13:07:45.735513+00:00"
   },
   {
-    "id": 4436,
-    "fingerprint": "5fcb55c0cef1df6040d9ec59c07eb4a2bed12a47a8c29379d3da677a25acf6f0",
-    "title": "Vagas de emprego de Ong em São Paulo, SP | Catho",
-    "organization": "Catho",
-    "url": "https://www.catho.com.br/vagas/ong/sao-paulo-sp/",
-    "snippet": "Vagas de emprego para Ong em São Paulo, SP. 14 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
-    "source": "www.catho.com.br",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-10-12T20:08:20.578260+00:00",
-    "last_seen": "2026-12-03T13:07:45.735513+00:00"
-  },
-  {
     "id": 5053,
     "fingerprint": "1e747d21ce9f46ac42d220a14d52c94d0d3218bda10cf72254e54b129727c5a6",
     "title": "Vagas de Trabalhar Em Ongs em São Paulo, SP | Indeed",
@@ -13802,20 +13830,6 @@
     "status": "new",
     "first_seen": "2026-11-18T19:15:11.574563+00:00",
     "last_seen": "2026-11-18T19:15:11.574563+00:00"
-  },
-  {
-    "id": 3932,
-    "fingerprint": "bd028253e31a3096916e868f7da69fb406acd0068de5016f6a8e035009a6bb29",
-    "title": "Vagas de Ongs em São Paulo, SP (Urgente!) - 2026 - Jooble",
-    "organization": "Br",
-    "url": "https://br.jooble.org/vagas-de-emprego-ongs/São-Paulo,-SP",
-    "snippet": "Vagas de Ongs em São Paulo, SP: mais de 28 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
-    "source": "br.jooble.org",
-    "category": "environmental",
-    "score": 40,
-    "status": "new",
-    "first_seen": "2026-09-28T18:30:33.924097+00:00",
-    "last_seen": "2026-11-16T20:49:16.057238+00:00"
   },
   {
     "id": 1806,
@@ -15201,7 +15215,7 @@
     "score": 38,
     "status": "new",
     "first_seen": "2026-08-21T11:26:09.847534+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5580,
@@ -15215,7 +15229,7 @@
     "score": 38,
     "status": "new",
     "first_seen": "2026-11-27T19:48:48.458336+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 5105,
@@ -15904,18 +15918,18 @@
     "last_seen": "2026-09-09T15:01:42.194721+00:00"
   },
   {
-    "id": 2737,
-    "fingerprint": "5b726d9d4131711ae5a4e5268d82d2021434ed0adfc7751a8836e42cec7e8a52",
-    "title": "Vagas de Docente em São Paulo, São Paulo, Brasil (781 vagas ...",
+    "id": 86,
+    "fingerprint": "08b292873744674a09f27f6293fde03f8ce593e26ad153094ed36e6362d9efbc",
+    "title": "Vagas de Educação Ambiental em Brasil (2,000+ vagas) | LinkedIn",
     "organization": "Br",
-    "url": "https://br.linkedin.com/jobs/docente-vagas-são-paulo",
-    "snippet": "As 781 melhores vagas de Docente hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Docente todos os dias.",
+    "url": "https://br.linkedin.com/jobs/educação-ambiental-vagas",
+    "snippet": "As 2,000+ melhores vagas de Educação Ambiental hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Educação Ambiental todos os dias.",
     "source": "br.linkedin.com",
-    "category": "schools",
+    "category": "universities",
     "score": 36,
     "status": "new",
-    "first_seen": "2026-09-02T14:59:26.105137+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "first_seen": "2026-07-22T12:25:17.372839+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 3057,
@@ -15923,13 +15937,13 @@
     "title": "Vagas de emprego de Educador ambiental em São Paulo, SP | Catho",
     "organization": "Catho",
     "url": "https://www.catho.com.br/vagas/educador-ambiental/sao-paulo-sp/",
-    "snippet": "Vagas de emprego para Educador ambiental em São Paulo, SP. 6 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "snippet": "Vagas de emprego para Educador ambiental em São Paulo, SP. 7 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
     "source": "www.catho.com.br",
     "category": "universities",
     "score": 36,
     "status": "new",
     "first_seen": "2026-09-09T15:01:42.194721+00:00",
-    "last_seen": "2026-12-23T17:45:04.281930+00:00"
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
   },
   {
     "id": 3827,
@@ -15943,6 +15957,48 @@
     "score": 36,
     "status": "new",
     "first_seen": "2026-09-25T15:44:36.446062+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 4292,
+    "fingerprint": "2614be6a6b6532f84718b3bf23769dc3234d5fc30e40a921b9046cf9d1bd4fa6",
+    "title": "Vagas de emprego de Biologia em São Paulo, SP | Catho",
+    "organization": "Catho",
+    "url": "https://www.catho.com.br/vagas/biologia/sao-paulo-sp/",
+    "snippet": "Vagas de emprego para Biologia em São Paulo, SP. 34 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
+    "source": "www.catho.com.br",
+    "category": "schools",
+    "score": 36,
+    "status": "new",
+    "first_seen": "2026-10-07T17:41:23.236859+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 5043,
+    "fingerprint": "7b6cac0a971e77916df5560bed0ba8626d8a539ab0f9ace4bea33f4fb4e10a03",
+    "title": "Vagas de Biologia em São Paulo, SP (Urgente!) - 2026 - Jooble",
+    "organization": "Br",
+    "url": "https://br.jooble.org/vagas-de-emprego-biologia/São-Paulo,-SP",
+    "snippet": "Vagas de Biologia em São Paulo, SP: mais de 342 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
+    "source": "br.jooble.org",
+    "category": "schools",
+    "score": 36,
+    "status": "new",
+    "first_seen": "2026-11-11T18:24:38.233462+00:00",
+    "last_seen": "2026-12-25T17:29:49.807775+00:00"
+  },
+  {
+    "id": 2737,
+    "fingerprint": "5b726d9d4131711ae5a4e5268d82d2021434ed0adfc7751a8836e42cec7e8a52",
+    "title": "Vagas de Docente em São Paulo, São Paulo, Brasil (781 vagas ...",
+    "organization": "Br",
+    "url": "https://br.linkedin.com/jobs/docente-vagas-são-paulo",
+    "snippet": "As 781 melhores vagas de Docente hoje em São Paulo, São Paulo, Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Docente todos os dias.",
+    "source": "br.linkedin.com",
+    "category": "schools",
+    "score": 36,
+    "status": "new",
+    "first_seen": "2026-09-02T14:59:26.105137+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
   },
   {
@@ -15958,20 +16014,6 @@
     "status": "new",
     "first_seen": "2026-12-15T08:19:09.159653+00:00",
     "last_seen": "2026-12-23T17:45:04.281930+00:00"
-  },
-  {
-    "id": 86,
-    "fingerprint": "08b292873744674a09f27f6293fde03f8ce593e26ad153094ed36e6362d9efbc",
-    "title": "Vagas de Educação Ambiental em Brasil (1,000+ vagas) | LinkedIn",
-    "organization": "Br",
-    "url": "https://br.linkedin.com/jobs/educação-ambiental-vagas",
-    "snippet": "As 1,000+ melhores vagas de Educação Ambiental hoje em Brasil. Aproveite sua rede profissional para conseguir emprego. Temos novas vagas de Educação Ambiental todos os dias.",
-    "source": "br.linkedin.com",
-    "category": "universities",
-    "score": 36,
-    "status": "new",
-    "first_seen": "2026-07-22T12:25:17.372839+00:00",
-    "last_seen": "2026-12-21T20:04:20.916285+00:00"
   },
   {
     "id": 5067,
@@ -16000,20 +16042,6 @@
     "status": "new",
     "first_seen": "2026-12-21T20:04:20.916285+00:00",
     "last_seen": "2026-12-21T20:04:20.916285+00:00"
-  },
-  {
-    "id": 4292,
-    "fingerprint": "2614be6a6b6532f84718b3bf23769dc3234d5fc30e40a921b9046cf9d1bd4fa6",
-    "title": "Vagas de emprego de Biologia em São Paulo, SP | Catho",
-    "organization": "Catho",
-    "url": "https://www.catho.com.br/vagas/biologia/sao-paulo-sp/",
-    "snippet": "Vagas de emprego para Biologia em São Paulo, SP. 34 vagas abertas em diferentes empresas. Envie hoje seu currículo GRÁTIS.",
-    "source": "www.catho.com.br",
-    "category": "schools",
-    "score": 36,
-    "status": "new",
-    "first_seen": "2026-10-07T17:41:23.236859+00:00",
-    "last_seen": "2026-12-18T16:37:33.312321+00:00"
   },
   {
     "id": 6331,
@@ -16238,20 +16266,6 @@
     "status": "new",
     "first_seen": "2026-11-23T22:27:52.869487+00:00",
     "last_seen": "2026-11-25T20:23:20.020022+00:00"
-  },
-  {
-    "id": 5043,
-    "fingerprint": "7b6cac0a971e77916df5560bed0ba8626d8a539ab0f9ace4bea33f4fb4e10a03",
-    "title": "Vagas de Biologia em São Paulo, SP (Urgente!) - 2026 - Jooble",
-    "organization": "Br",
-    "url": "https://br.jooble.org/vagas-de-emprego-biologia/São-Paulo,-SP",
-    "snippet": "Vagas de Biologia em São Paulo, SP: mais de 328 anúncios ativos • Salário competitivo • Período integral, parcial ou temporário • Encontre trabalho no Jooble!",
-    "source": "br.jooble.org",
-    "category": "schools",
-    "score": 36,
-    "status": "new",
-    "first_seen": "2026-11-11T18:24:38.233462+00:00",
-    "last_seen": "2026-11-23T22:27:52.869487+00:00"
   },
   {
     "id": 2434,
